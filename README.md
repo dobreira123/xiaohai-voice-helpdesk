@@ -6,9 +6,10 @@
 
 ## Demo Video
 
-[![Watch the demo video (2 min 40 s)](images/video-thumbnail.jpg)](https://github.com/dobreira123/xiaohai-voice-helpdesk/blob/main/demo/xiaohai_voice_demo.mp4)
+[![Watch the demo video (2 min 40 s)](https://img.youtube.com/vi/jh3q4FUSRkM/hqdefault.jpg)](https://youtu.be/jh3q4FUSRkM)
 
-▶ **[Watch the demo video (2 min 40 s, MP4 on GitHub)](https://github.com/dobreira123/xiaohai-voice-helpdesk/blob/main/demo/xiaohai_voice_demo.mp4)**
+▶ **[Watch the demo video on YouTube (2 min 40 s)](https://youtu.be/jh3q4FUSRkM)** — a copy is also in
+[`demo/xiaohai_voice_demo.mp4`](demo/xiaohai_voice_demo.mp4).
 
 *All voices in the video are **synthetic** (edge-tts); all names, prices and bookings are made up.*
 
